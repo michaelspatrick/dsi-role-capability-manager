@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Role Capability Manager
+ * Plugin Name: DSI – Role Capability Manager
  * Description: Administrators can edit capabilities on roles (add/remove caps; add custom caps).
  * Version: 1.0.0
  * Author: Michael Patrick
